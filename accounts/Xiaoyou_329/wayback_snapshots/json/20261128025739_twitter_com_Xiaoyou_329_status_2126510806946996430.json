@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1906360034725961728",
+    "conversation_id": "2126465912467583158",
+    "created_at": "2026-11-28T02:57:39.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T03:57:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126510806946996430"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1999063254015066112",
+          "start": 0,
+          "username": "wobuxingfuTAT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126510806946996430",
+    "in_reply_to_user_id": "1999063254015066112",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126507927448277110",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wobuxingfuTAT 小元元T T"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1906360034725961728",
+        "conversation_id": "2126465912467583158",
+        "created_at": "2026-11-28T02:57:39.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:57:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126510806946996430"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1999063254015066112",
+              "start": 0,
+              "username": "wobuxingfuTAT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126510806946996430",
+        "in_reply_to_user_id": "1999063254015066112",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126507927448277110",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wobuxingfuTAT 小元元T T"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1999063254015066112",
+        "conversation_id": "2126465912467583158",
+        "created_at": "2026-11-28T02:46:13.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:46:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126507927448277110"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1906360034725961728",
+              "start": 0,
+              "username": "Xiaoyou_329"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126507927448277110",
+        "in_reply_to_user_id": "1906360034725961728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126465912467583158",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xiaoyou_329 宝宝没事呀我在呢乖乖睡觉觉"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-30T14:57:14.000Z",
+        "description": "敏感是你与世界共情的天赋 不要哭\n恭喜你发现了宝藏牙 @Xiaoya_329",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 27,
+                "username": "Xiaoya_329"
+              }
+            ]
+          }
+        },
+        "id": "1906360034725961728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126510806946996430",
+        "name": "小由",
+        "pinned_tweet_id": "2024557145899856133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1906360034725961728/1757936963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097562944405966848/c2VkkXJb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17387,
+          "following_count": 169,
+          "like_count": 7515,
+          "listed_count": 23,
+          "media_count": 1251,
+          "tweet_count": 8179
+        },
+        "url": "",
+        "username": "Xiaoyou_329",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-11T10:26:56.000Z",
+        "description": "想再靠近你一点^^@jdkdgx",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 9,
+                "username": "jdkdgx"
+              }
+            ]
+          }
+        },
+        "id": "1999063254015066112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126508080888471798",
+        "name": "呆呆元",
+        "pinned_tweet_id": "2002443201282781342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1999063254015066112/1795628329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125645394189389824/S8jpci_8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 63,
+          "like_count": 316,
+          "listed_count": 2,
+          "media_count": 509,
+          "tweet_count": 4888
+        },
+        "url": "",
+        "username": "wobuxingfuTAT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

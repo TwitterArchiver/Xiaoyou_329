@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1906360034725961728",
+    "conversation_id": "2126175868032864699",
+    "created_at": "2026-11-27T05:38:18.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T06:38:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126188845687590937"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1525680946531344385",
+          "start": 0,
+          "username": "duzhongsheng2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126188845687590937",
+    "in_reply_to_user_id": "1525680946531344385",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126187592056181030",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@duzhongsheng2 你猜对了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1906360034725961728",
+        "conversation_id": "2126175868032864699",
+        "created_at": "2026-11-27T05:38:18.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:38:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126188845687590937"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1525680946531344385",
+              "start": 0,
+              "username": "duzhongsheng2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126188845687590937",
+        "in_reply_to_user_id": "1525680946531344385",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126187592056181030",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@duzhongsheng2 你猜对了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1525680946531344385",
+        "conversation_id": "2126175868032864699",
+        "created_at": "2026-11-27T05:33:19.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T06:33:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126187592056181030"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1906360034725961728",
+              "start": 0,
+              "username": "Xiaoyou_329"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126187592056181030",
+        "in_reply_to_user_id": "1906360034725961728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126175868032864699",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xiaoyou_329 不会有人这么无情丢下你吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-30T14:57:14.000Z",
+        "description": "敏感是你与世界共情的天赋 不要哭\n恭喜你发现了宝藏牙 @Xiaoya_329",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 27,
+                "username": "Xiaoya_329"
+              }
+            ]
+          }
+        },
+        "id": "1906360034725961728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126188845687590937",
+        "name": "小由",
+        "pinned_tweet_id": "2024557145899856133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1906360034725961728/1757936963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097562944405966848/c2VkkXJb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17284,
+          "following_count": 168,
+          "like_count": 7512,
+          "listed_count": 22,
+          "media_count": 1247,
+          "tweet_count": 8155
+        },
+        "url": "",
+        "username": "Xiaoyou_329",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-15T03:34:34.000Z",
+        "description": "网上评论小能手，我的评论百分之百是善意的，不是来网上吵架的也不会吵架，谢谢。顺便找个搭子吧，杭州或湖州安吉地区。dom 绳缚爱好者 很好相处 可聊天可聊涩。BBW极度爱好者，胖胖的女孩子真的很可爱☺️",
+        "id": "1525680946531344385",
+        "is_identity_verified": false,
+        "location": "杭州余杭区/湖州安吉",
+        "most_recent_tweet_id": "2126187592056181030",
+        "name": "巧麦麦泥嚎piu酿",
+        "pinned_tweet_id": "1776032798392070300",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1605059921770422272/VqFcJuka_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 133,
+          "following_count": 4766,
+          "like_count": 15,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 5408
+        },
+        "url": "",
+        "username": "duzhongsheng2",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

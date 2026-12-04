@@ -1,0 +1,170 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124539674962366464"
+      ]
+    },
+    "author_id": "1906360034725961728",
+    "conversation_id": "2124539681673236891",
+    "created_at": "2026-11-22T16:25:06.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T17:25:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124539681673236891"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/d7dsAxoRNT",
+          "end": 29,
+          "expanded_url": "https://x.com/Xiaoyou_329/status/2124539681673236891/photo/1",
+          "media_key": "3_2124539674962366464",
+          "start": 6,
+          "url": "https://t.co/d7dsAxoRNT"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124539681673236891",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124539674962366464"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我和我炮友 https://t.co/d7dsAxoRNT"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 588,
+        "media_key": "3_2124539674962366464",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXvhk_1bEAAV3Is.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124539674962366464"
+          ]
+        },
+        "author_id": "1906360034725961728",
+        "conversation_id": "2124539681673236891",
+        "created_at": "2026-11-22T16:25:06.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T17:25:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124539681673236891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/d7dsAxoRNT",
+              "end": 29,
+              "expanded_url": "https://x.com/Xiaoyou_329/status/2124539681673236891/photo/1",
+              "media_key": "3_2124539674962366464",
+              "start": 6,
+              "url": "https://t.co/d7dsAxoRNT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124539681673236891",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124539674962366464"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我和我炮友 https://t.co/d7dsAxoRNT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-30T14:57:14.000Z",
+        "description": "敏感是你与世界共情的天赋 不要哭\n恭喜你发现了宝藏牙 @Xiaoya_329",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 27,
+                "username": "Xiaoya_329"
+              }
+            ]
+          }
+        },
+        "id": "1906360034725961728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124539681673236891",
+        "name": "小由",
+        "pinned_tweet_id": "2024557145899856133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1906360034725961728/1757936963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097562944405966848/c2VkkXJb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17214,
+          "following_count": 169,
+          "like_count": 7511,
+          "listed_count": 22,
+          "media_count": 1242,
+          "tweet_count": 8115
+        },
+        "url": "",
+        "username": "Xiaoyou_329",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1906360034725961728",
+    "conversation_id": "2123839640440537572",
+    "created_at": "2026-11-21T11:17:20.000Z",
+    "display_text_range": [
+      9,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T12:17:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124099839919292486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1751804754366435328",
+          "start": 0,
+          "username": "ra1nra1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124099839919292486",
+    "in_reply_to_user_id": "1751804754366435328",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123839640440537572",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ra1nra1 唉 看得我不走楼梯不走电梯了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1906360034725961728",
+        "conversation_id": "2123839640440537572",
+        "created_at": "2026-11-21T11:17:20.000Z",
+        "display_text_range": [
+          9,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:17:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124099839919292486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1751804754366435328",
+              "start": 0,
+              "username": "ra1nra1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124099839919292486",
+        "in_reply_to_user_id": "1751804754366435328",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123839640440537572",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ra1nra1 唉 看得我不走楼梯不走电梯了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751804754366435328",
+        "conversation_id": "2123839640440537572",
+        "created_at": "2026-11-20T18:03:23.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:03:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123839640440537572"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123839640440537572",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2151,
+          "like_count": 66,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "偏偏用心选的都是错的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-03-30T14:57:14.000Z",
+        "description": "敏感是你与世界共情的天赋 不要哭\n恭喜你发现了宝藏牙 @Xiaoya_329",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 38,
+                "start": 27,
+                "username": "Xiaoya_329"
+              }
+            ]
+          }
+        },
+        "id": "1906360034725961728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124099839919292486",
+        "name": "小由",
+        "pinned_tweet_id": "2024557145899856133",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1906360034725961728/1757936963",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097562944405966848/c2VkkXJb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17254,
+          "following_count": 169,
+          "like_count": 7513,
+          "listed_count": 22,
+          "media_count": 1240,
+          "tweet_count": 8111
+        },
+        "url": "",
+        "username": "Xiaoyou_329",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-29T03:09:40.000Z",
+        "description": "https://t.co/6Rq5KdBqW2",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/k89572",
+                "end": 23,
+                "expanded_url": "https://ngl.link/k89572",
+                "start": 0,
+                "url": "https://t.co/6Rq5KdBqW2"
+              }
+            ]
+          }
+        },
+        "id": "1751804754366435328",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123839640440537572",
+        "name": "rain",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028053409606332416/voVGTkHs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 0,
+          "like_count": 147,
+          "listed_count": 1,
+          "media_count": 77,
+          "tweet_count": 193
+        },
+        "url": "",
+        "username": "ra1nra1",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
